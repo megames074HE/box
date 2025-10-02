@@ -6,6 +6,12 @@ body {
     font-style: normal;
     height: 100vh;
     margin: 0;
+    transition: all 2s ease-in-out;
+
+}
+
+body:hover {
+    transform: perspective(1000px)
 }
 
 
@@ -19,7 +25,12 @@ main {
     display: flex;
     gap: 1rem;
     
+    transition: all 2s ease-in-out;
 
+}
+
+main:hover {
+    transform: perspective(1000px)
 }
 
 h1 {
@@ -33,5 +44,36 @@ h1 {
 img {
     border-radius: 100%;
     width: 8rem;
+    transition: all 2s ease-in-out
+
+}
+
+a {
+    transition: all 1s ease-in-out
+}
+
+a:hover {
+    color: black;
+}
+
+.card {
+    background-color: ae201c;
+    transition: all 2s ease-in-out;
+
+}
+
+.card:hover {
+    border-color: red;
+    transform: perspective(1000px) rotateY(360deg) rotateX(0deg) scale(1.1);
+    background-color: dodgerblue;
+    color: white;
+    backface-visibility: hidden;
+
+
+}
+
+img:hover{
+    transform: rotate(200deg) scale(1.3);
+    
 
 }
